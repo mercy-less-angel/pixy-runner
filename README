@@ -1,0 +1,54 @@
+# Pixel Runner
+
+A retro‐style browser game where players guide a pixel hero over oncoming obstacles. Enter your name, press Start, and jump your way to a 
+high score. Your best run is saved per player for endless replayability. this is only a basic game and it is recommended to be modified for better uses
+
+---
+
+## Description
+
+Pixel Runner is a self-contained HTML5 game that runs in any modern browser. Players enter a name, start the game, and use jump mechanics 
+to avoid obstacles scrolling in from the right. A parallax ground scrolls below two layers of pixel grass, creating depth and a smooth 
+difficulty curve. Scores increment each time an obstacle is cleared, and the highest score per name is stored in localStorage.
+
+## Controls
+
+- Spacebar or Up Arrow: make the runner jump  
+- Click **Play Again** after game over to restart  
+
+---
+
+## Features
+
+- Name entry with personalized HUD and game-over message  
+- Block-style pixel art runner and obstacles  
+- Two-layer parallax ground for retro depth  
+- Smooth difficulty increase as score rises  
+- High score persistence using localStorage  
+- Fully self-contained in a single HTML file  
+
+---
+
+## Customization
+
+- Modify canvas dimensions by editing the `width` and `height` attributes on the `<canvas>` tag.  
+- Tweak runner physics in the `Runner` class (gravity, jumpStrength).  
+- Adjust obstacle frequency and speed in the `gameLoop` spawn logic.  
+- Swap colors or replace the runner and obstacle rectangles with pixel-art sprites.  
+- Change fonts by updating the Google Fonts link at the bottom of the HTML.  
+
+---
+
+## Future Enhancements 
+
+- Add collectible coins, power-ups, or temporary shields  
+- Introduce day/night cycles or background color transitions  
+- Implement sound effects for jumps, collisions, and scoring  
+- Create on-screen touch buttons for mobile compatibility  
+- Share scores to a global leaderboard via a backend service  
+
+---
+
+## License
+
+This project is released under the WTFPL License. See the [LICENSE](LICENSE) file for details.
